@@ -49,13 +49,35 @@ textarea{min-height:90px;resize:vertical}
 .upi-id{display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:#101010;border:1px solid #514a3c;border-radius:6px;padding:10px 12px;margin:12px 0}
 .upi-id code{font-size:14px;overflow-wrap:anywhere;color:var(--white);flex:1}
 .smallbtn{border:1px solid var(--gold);background:transparent;color:var(--gold);padding:8px 11px;border-radius:5px;font-weight:700;cursor:pointer}
-@media(max-width:600px){.paymentbox{grid-template-columns:1fr;padding:15px}.qrframe img{max-width:300px}}
-@media(max-width:600px){.grid{grid-template-columns:1fr}.hero{padding:54px 0}.nav a{display:none}.formbox{padding:15px}}
 
+@media(max-width:600px) {
+  .paymentbox {
+    grid-template-columns: 1fr;
+    padding: 15px;
+  }
 
+  .qrframe img {
+    max-width: 300px;
+  }
 
+  .grid {
+    grid-template-columns: 1fr;
+  }
 
-..fabric-gallery {
+  .hero {
+    padding: 54px 0;
+  }
+
+  .nav a {
+    display: none;
+  }
+
+  .formbox {
+    padding: 15px;
+  }
+}
+
+.fabric-gallery {
   display: grid !important;
   grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   gap: 10px;
@@ -77,6 +99,7 @@ textarea{min-height:90px;resize:vertical}
   border-radius: 10px;
   border: 2px solid #d6b36a;
 }
+
 
 }
 
