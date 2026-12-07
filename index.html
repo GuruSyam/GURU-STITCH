@@ -312,55 +312,147 @@ textarea{min-height:90px;resize:vertical}
 
         <span class="service-tag">06 · CUSTOM DENIM</span>
         <h3>Jeans Stitching Only</h3>
-        <p>Bring your own jeans fabric for custom stitching.</p>
-        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20want%20jeans%20stitching%20only.">Enquire on WhatsApp →</a>
-      </div>
 
-      <!-- SERVICE 7 -->
-      <div class="service-card">
-        <img class="service-image"
-        src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=900"
-        alt="Denim jeans">
+/* GURU STITCH PREMIUM SERVICES */
+#services .services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
 
-        <span class="service-tag">07 · DENIM CARE</span>
-        <h3>Jeans Alteration</h3>
-        <p>Get your jeans fitting and alterations done at our shop.</p>
-        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20need%20jeans%20alteration.">Enquire on WhatsApp →</a>
-      </div>
+#services .service-card {
+  background: linear-gradient(145deg, #201e19, #151515);
+  border: 1px solid #665638;
+  border-radius: 16px;
+  padding: 12px;
+  min-width: 0;
+  overflow: hidden;
+}
 
-      <!-- SERVICE 8 -->
-      <div class="service-card">
-        <img class="service-image"
-        src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=900"
-        alt="Fashion clothing">
+#services .service-image {
+  width: 100%;
+  height: 155px;
+  object-fit: cover;
+  display: block;
+  border-radius: 11px;
+  margin-bottom: 14px;
+}
 
-        <span class="service-tag">08 · PERFECT FIT</span>
-        <h3>Alterations</h3>
-        <p>Give your favourite clothes a better fit with our alteration service.</p>
-        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20need%20clothing%20alterations.">Enquire on WhatsApp →</a>
-      </div>
+#services .service-tag {
+  color: #d6b36a;
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 700;
+}
 
-      <!-- SERVICE 9 -->
-      <div class="service-card">
-        <img class="service-image"
-        src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=900"
-        alt="Fabric collection">
+#services .service-card h3 {
+  color: #f8f0df;
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 9px 0;
+}
 
-        <span class="service-tag">09 · FABRIC COLLECTION</span>
-        <h3>Fabric Only</h3>
-        <p>Explore available fabrics and purchase without stitching.</p>
-        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20am%20interested%20in%20buying%20fabric%20only.">Enquire on WhatsApp →</a>
-      </div>
+#services .service-card p {
+  color: #c5bdad;
+  font-size: 13px;
+  line-height: 1.6;
+}
 
-      <!-- PREMIUM BANNER -->
-      <div class="service-banner">
-        <div>
-          <span class="service-tag">GURU STITCH · MADE FOR YOU</span>
-          <h3>Perfect Fit. Every Time.</h3>
-          <p>Your style, our craftsmanship.</p>
-        </div>
-        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20want%20to%20enquire.">Contact Us →</a>
-      </div>
+#services .service-btn {
+  display: inline-block;
+  background: #d6b36a;
+  color: #151515;
+  text-decoration: none;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+#services .fabric-details {
+  margin-top: 14px;
+}
+
+#services .fabric-details summary {
+  color: #d6b36a;
+  border: 1px solid #d6b36a;
+  border-radius: 8px;
+  padding: 11px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#services .fabric-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  width: 100%;
+  margin-top: 14px;
+}
+
+#services .fabric-gallery a {
+  min-width: 0;
+}
+
+#services .fabric-gallery img {
+  display: block;
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+#services .service-banner {
+  background: #1b1915;
+  border: 1px solid #d6b36a;
+  border-radius: 16px;
+  padding: 22px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+#services .service-banner h3 {
+  color: #f8f0df;
+}
+
+#services .service-banner p {
+  color: #c5bdad;
+}
+
+@media(max-width:600px) {
+  #services .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  #services .service-card {
+    padding: 9px;
+  }
+
+  #services .service-image {
+    height: 115px;
+  }
+
+  #services .service-card h3 {
+    font-size: 14px;
+  }
+
+  #services .service-card p {
+    font-size: 12px;
+  }
+
+  #services .service-btn {
+    font-size: 10px;
+    padding: 9px 8px;
+  }
+
+  #services .fabric-gallery img {
+    height: 120px;
+  }
+}
+
 
     </div>
   </div>
