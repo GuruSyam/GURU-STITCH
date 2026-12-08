@@ -95,8 +95,101 @@ textarea{min-height:90px;resize:vertical}
   border-radius: 8px;
   display: block;
 
+
+/* GURU STITCH - MIDNIGHT GOLD SERVICES */
+#services .section-title {
+  color: #e4c17c;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 5vw, 42px);
+  text-align: center;
+  letter-spacing: 1px;
 }
+
+#services .sub {
+  color: #c8bfae;
+  text-align: center;
+  line-height: 1.8;
 }
+
+#services .service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+#services .service-card {
+  min-width: 0;
+  padding: 16px;
+  border: 1px solid #6e5936;
+  border-radius: 16px;
+  background: linear-gradient(145deg, #191611, #100f0d);
+  overflow: hidden;
+}
+
+#services .gs-service-photo {
+  display: block;
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 11px;
+  border: 1px solid #80683d;
+  margin-bottom: 16px;
+}
+
+#services .service-tag {
+  display: inline-block;
+  color: #d6b36a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+#services .service-card h3 {
+  color: #e4c786;
+  font-family: Georgia, serif;
+  font-size: 21px;
+  line-height: 1.4;
+  margin: 8px 0 12px;
+}
+
+#services .service-card p {
+  color: #ded6c8;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+#services .service-btn {
+  display: inline-block;
+  color: #e4c17c;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid #a9874e;
+  padding-bottom: 5px;
+  margin-top: 10px;
+}
+
+@media(max-width:800px) {
+  #services .service-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media(max-width:520px) {
+  #services .service-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #services .gs-service-photo {
+    height: 150px;
+  }
+
+  #services .service-card h3 {
+    font-size: 19px;
+  }
+}
+
 }
 </style>
 </head>
@@ -119,106 +212,116 @@ textarea{min-height:90px;resize:vertical}
   </div>
 </section>
 
+
 <section id="services">
   <div class="wrap">
-    <h2 class="section-title">Our services</h2>
-    
-<p class="sub">Expert tailoring. Premium fabrics. A perfect fit, made just for you.</p>
 
-<div class="service-grid">
+    <h2 class="section-title">Our Services</h2>
+    <p class="sub">Expert tailoring. Premium fabrics. A perfect fit, made just for you.</p>
 
-  <!-- SERVICE 1: SHIRT FABRIC + STITCHING -->
-  <div class="service-card featured-service">
-    <div class="service-info">
-      <span class="service-tag">01 · CUSTOM TAILORING</span>
-      <h3>Shirt Fabric + Stitching</h3>
-      <p>Choose your favourite fabric and get it stitched to your preference.</p>
+    <div class="service-grid">
+
+      <!-- 01 SHIRT FABRIC + STITCHING -->
+      <div class="service-card featured-service">
+        <img class="gs-service-photo" src="shirt-fabric-and-stitching.jpg" alt="Shirt fabric and stitching">
+
+        <div class="service-info">
+          <span class="service-tag">01 · CUSTOM TAILORING</span>
+          <h3>Shirt Fabric + Stitching</h3>
+          <p>Choose your favourite fabric and get it stitched to your preference.</p>
+        </div>
+
+        <div class="fabric-gallery">
+          <a href="Screenshot_20261204_142200_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142200_Gallery.jpg" alt="Fabric 1"></a>
+          <a href="Screenshot_20261204_142204_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142204_Gallery.jpg" alt="Fabric 2"></a>
+          <a href="Screenshot_20261204_142207_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142207_Gallery.jpg" alt="Fabric 3"></a>
+          <a href="Screenshot_20261204_142210_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142210_Gallery.jpg" alt="Fabric 4"></a>
+          <a href="Screenshot_20261204_142217_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142217_Gallery.jpg" alt="Fabric 5"></a>
+          <a href="Screenshot_20261204_142221_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142221_Gallery.jpg" alt="Fabric 6"></a>
+          <a href="Screenshot_20261204_142226_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142226_Gallery.jpg" alt="Fabric 7"></a>
+          <a href="Screenshot_20261204_142230_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142230_Gallery.jpg" alt="Fabric 8"></a>
+          <a href="Screenshot_20261204_142232_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142232_Gallery.jpg" alt="Fabric 9"></a>
+          <a href="Screenshot_20261204_142236_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142236_Gallery.jpg" alt="Fabric 10"></a>
+          <a href="file_00000000d9e08211848804d778813f71.png" target="_blank"><img src="file_00000000d9e08211848804d778813f71.png" alt="Fabric 11"></a>
+          <a href="Screenshot_20261205_150317_Gallery.jpg" target="_blank"><img src="Screenshot_20261205_150317_Gallery.jpg" alt="Fabric 12"></a>
+        </div>
+
+        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20am%20interested%20in%20shirt%20fabric%20and%20stitching.">Enquire on WhatsApp →</a>
+      </div>
+
+      <!-- 02 SHIRT STITCHING ONLY -->
+      <div class="service-card">
+        <img class="gs-service-photo" src="shirt-stitching-only.jpg" alt="Shirt stitching only">
+        <span class="service-tag">02 · CUSTOM STITCHING</span>
+        <h3>Shirt Stitching Only</h3>
+        <p>Bring your own fabric. We will stitch your shirt to your measurements.</p>
+        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20want%20shirt%20stitching%20only.">Enquire on WhatsApp →</a>
+      </div>
+
+      <!-- 03 FORMAL PANT FABRIC + STITCHING -->
+      <div class="service-card">
+        <img class="gs-service-photo" src="formal-pant-fabric-and-stitching.jpg" alt="Formal pant fabric and stitching">
+        <span class="service-tag">03 · FORMAL COLLECTION</span>
+        <h3>Formal Pant Fabric + Stitching</h3>
+        <p>Choose from available fabrics and get your formal pants custom stitched.</p>
+        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20want%20formal%20pant%20fabric%20and%20stitching.">Enquire on WhatsApp →</a>
+      </div>
+
+      <!-- 04 FORMAL PANT STITCHING ONLY -->
+      <div class="service-card">
+        <img class="gs-service-photo" src="formal-pant-stitching-only.jpg" alt="Formal pant stitching only">
+        <span class="service-tag">04 · CUSTOM STITCHING</span>
+        <h3>Formal Pant Stitching Only</h3>
+        <p>Bring your own fabric for perfectly fitted formal pants.</p>
+        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20want%20formal%20pant%20stitching%20only.">Enquire on WhatsApp →</a>
+      </div>
+
+      <!-- 05 JEANS FABRIC + STITCHING -->
+      <div class="service-card">
+        <img class="gs-service-photo" src="jeans-fabric-and-stitching.jpg" alt="Jeans fabric and stitching">
+        <span class="service-tag">05 · DENIM COLLECTION</span>
+        <h3>Jeans Fabric + Stitching</h3>
+        <p>Choose your jeans fabric and get your jeans stitched to your measurements.</p>
+        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20want%20jeans%20fabric%20and%20stitching.">Enquire on WhatsApp →</a>
+      </div>
+
+      <!-- 06 JEANS STITCHING ONLY -->
+      <div class="service-card">
+        <img class="gs-service-photo" src="jeans-stitching-only.jpg" alt="Jeans stitching only">
+        <span class="service-tag">06 · CUSTOM DENIM</span>
+        <h3>Jeans Stitching Only</h3>
+        <p>Bring your own jeans fabric for custom stitching.</p>
+        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20want%20jeans%20stitching%20only.">Enquire on WhatsApp →</a>
+      </div>
+
+      <!-- 07 JEANS ALTERATION -->
+      <div class="service-card">
+        <img class="gs-service-photo" src="jeans-alteration.jpg" alt="Jeans alteration">
+        <span class="service-tag">07 · DENIM CARE</span>
+        <h3>Jeans Alteration</h3>
+        <p>Get your jeans fitting and alterations done at our shop.</p>
+        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20need%20jeans%20alteration.">Enquire on WhatsApp →</a>
+      </div>
+
+      <!-- 08 FORMAL ALTERATION -->
+      <div class="service-card">
+        <img class="gs-service-photo" src="alterations.jpg" alt="Formal alteration">
+        <span class="service-tag">08 · PERFECT FIT</span>
+        <h3>Formal Alteration</h3>
+        <p>Give your favourite clothes a better fit with our alteration service.</p>
+        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20need%20clothing%20alterations.">Enquire on WhatsApp →</a>
+      </div>
+
+      <!-- 09 FABRICS ONLY -->
+      <div class="service-card">
+        <img class="gs-service-photo" src="fabric-only.jpg" alt="Fabrics only">
+        <span class="service-tag">09 · FABRIC COLLECTION</span>
+        <h3>Fabrics Only</h3>
+        <p>Explore available fabrics and purchase without stitching.</p>
+        <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20am%20interested%20in%20buying%20fabric%20only.">Enquire on WhatsApp →</a>
+      </div>
+
     </div>
-
-    <div class="fabric-gallery">
-      <a href="Screenshot_20261204_142200_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142200_Gallery.jpg" alt="Fabric 1"></a>
-      <a href="Screenshot_20261204_142204_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142204_Gallery.jpg" alt="Fabric 2"></a>
-      <a href="Screenshot_20261204_142207_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142207_Gallery.jpg" alt="Fabric 3"></a>
-      <a href="Screenshot_20261204_142210_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142210_Gallery.jpg" alt="Fabric 4"></a>
-      <a href="Screenshot_20261204_142217_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142217_Gallery.jpg" alt="Fabric 5"></a>
-      <a href="Screenshot_20261204_142221_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142221_Gallery.jpg" alt="Fabric 6"></a>
-      <a href="Screenshot_20261204_142226_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142226_Gallery.jpg" alt="Fabric 7"></a>
-      <a href="Screenshot_20261204_142230_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142230_Gallery.jpg" alt="Fabric 8"></a>
-      <a href="Screenshot_20261204_142232_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142232_Gallery.jpg" alt="Fabric 9"></a>
-      <a href="Screenshot_20261204_142236_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142236_Gallery.jpg" alt="Fabric 10"></a>
-      <a href="file_00000000d9e08211848804d778813f71.png" target="_blank"><img src="file_00000000d9e08211848804d778813f71.png" alt="Fabric 11"></a>
-      <a href="Screenshot_20261205_150317_Gallery.jpg" target="_blank"><img src="Screenshot_20261205_150317_Gallery.jpg" alt="Fabric 12"></a>
-    </div>
-
-    <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20am%20interested%20in%20shirt%20fabric%20and%20stitching.">Enquire on WhatsApp →</a>
-  </div>
-
-  <!-- SERVICE 2 -->
-  <div class="service-card">
-    <span class="service-tag">02 · CUSTOM STITCHING</span>
-    <h3>Shirt Stitching Only</h3>
-    <p>Bring your own fabric. We will stitch your shirt to your measurements.</p>
-    <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20want%20shirt%20stitching%20only.">Enquire on WhatsApp →</a>
-  </div>
-
-  <!-- SERVICE 3 -->
-  <div class="service-card">
-    <span class="service-tag">03 · FORMAL COLLECTION</span>
-    <h3>Formal Pant Fabric + Stitching</h3>
-    <p>Choose from available fabrics and get your formal pants custom stitched.</p>
-    <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20want%20formal%20pant%20fabric%20and%20stitching.">Enquire on WhatsApp →</a>
-  </div>
-
-  <!-- SERVICE 4 -->
-  <div class="service-card">
-    <span class="service-tag">04 · CUSTOM STITCHING</span>
-    <h3>Formal Pant Stitching Only</h3>
-    <p>Bring your own fabric for perfectly fitted formal pants.</p>
-    <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20want%20formal%20pant%20stitching%20only.">Enquire on WhatsApp →</a>
-  </div>
-
-  <!-- SERVICE 5 -->
-  <div class="service-card">
-    <span class="service-tag">05 · DENIM COLLECTION</span>
-    <h3>Jeans Fabric + Stitching</h3>
-    <p>Choose your jeans fabric and get your jeans stitched to your measurements.</p>
-    <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20want%20jeans%20fabric%20and%20stitching.">Enquire on WhatsApp →</a>
-  </div>
-
-  <!-- SERVICE 6 -->
-  <div class="service-card">
-    <span class="service-tag">06 · CUSTOM DENIM</span>
-    <h3>Jeans Stitching Only</h3>
-    <p>Bring your own jeans fabric for custom stitching.</p>
-    <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20want%20jeans%20stitching%20only.">Enquire on WhatsApp →</a>
-  </div>
-
-  <!-- SERVICE 7 -->
-  <div class="service-card">
-    <span class="service-tag">07 · DENIM CARE</span>
-    <h3>Jeans Alteration</h3>
-    <p>Get your jeans fitting and alterations done at our shop.</p>
-    <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20need%20jeans%20alteration.">Enquire on WhatsApp →</a>
-  </div>
-
-  <!-- SERVICE 8 -->
-  <div class="service-card">
-    <span class="service-tag">08 · PERFECT FIT</span>
-    <h3>Alterations</h3>
-    <p>Give your favourite clothes a better fit with our alteration service.</p>
-    <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20need%20clothing%20alterations.">Enquire on WhatsApp →</a>
-  </div>
-
-  <!-- SERVICE 9 -->
-  <div class="service-card">
-    <span class="service-tag">09 · FABRIC COLLECTION</span>
-    <h3>Fabric Only</h3>
-    <p>Explore available fabrics and purchase without stitching.</p>
-    <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20am%20interested%20in%20buying%20fabric%20only.">Enquire on WhatsApp →</a>
-  </div>
-
-  </div>
-233 </section>
   </div>
 </section>
 
