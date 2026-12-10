@@ -191,7 +191,40 @@ textarea{min-height:90px;resize:vertical}
   }
 }
 
+
+.fabric-gallery [hidden] {
+  display: none !important;
 }
+
+.fabric-more-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 17px 12px;
+  background: linear-gradient(135deg, #191919, #292319);
+  border: 1px solid #d6b36a;
+  border-radius: 10px;
+  color: #e4c17c;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  font-family: Georgia, serif;
+  letter-spacing: 1.5px;
+}
+
+.more-plus {
+  font-size: 25px;
+}
+
+.more-title {
+  font-size: 14px;
+}
+
+.more-arrow {
+  font-size: 18px;
+}
+
 </style>
 </head>
 <body>
@@ -232,20 +265,36 @@ textarea{min-height:90px;resize:vertical}
           <p>Choose your favourite fabric and get it stitched to your preference.</p>
         </div>
 
-        <div class="fabric-gallery">
-          <a href="Screenshot_20261204_142200_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142200_Gallery.jpg" alt="Fabric 1"></a>
-          <a href="Screenshot_20261204_142204_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142204_Gallery.jpg" alt="Fabric 2"></a>
-          <a href="Screenshot_20261204_142207_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142207_Gallery.jpg" alt="Fabric 3"></a>
-          <a href="Screenshot_20261204_142210_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142210_Gallery.jpg" alt="Fabric 4"></a>
-          <a href="Screenshot_20261204_142217_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142217_Gallery.jpg" alt="Fabric 5"></a>
-          <a href="Screenshot_20261204_142221_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142221_Gallery.jpg" alt="Fabric 6"></a>
-          <a href="Screenshot_20261204_142226_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142226_Gallery.jpg" alt="Fabric 7"></a>
-          <a href="Screenshot_20261204_142230_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142230_Gallery.jpg" alt="Fabric 8"></a>
-          <a href="Screenshot_20261204_142232_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142232_Gallery.jpg" alt="Fabric 9"></a>
-          <a href="Screenshot_20261204_142236_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142236_Gallery.jpg" alt="Fabric 10"></a>
-          <a href="file_00000000d9e08211848804d778813f71.png" target="_blank"><img src="file_00000000d9e08211848804d778813f71.png" alt="Fabric 11"></a>
-          <a href="Screenshot_20261205_150317_Gallery.jpg" target="_blank"><img src="Screenshot_20261205_150317_Gallery.jpg" alt="Fabric 12"></a>
-        </div>
+        
+<div class="fabric-gallery" id="fabricGallery">
+
+  <a href="Screenshot_20261204_142200_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142200_Gallery.jpg" alt="Fabric 1"></a>
+  <a href="Screenshot_20261204_142204_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142204_Gallery.jpg" alt="Fabric 2"></a>
+  <a href="Screenshot_20261204_142207_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142207_Gallery.jpg" alt="Fabric 3"></a>
+  <a href="Screenshot_20261204_142210_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142210_Gallery.jpg" alt="Fabric 4"></a>
+
+  <a href="Screenshot_20261204_142217_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142217_Gallery.jpg" alt="Fabric 5"></a>
+  <a href="Screenshot_20261204_142221_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142221_Gallery.jpg" alt="Fabric 6"></a>
+  <a href="Screenshot_20261204_142226_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142226_Gallery.jpg" alt="Fabric 7"></a>
+  <a href="Screenshot_20261204_142230_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142230_Gallery.jpg" alt="Fabric 8"></a>
+
+  <a href="Screenshot_20261204_142232_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142232_Gallery.jpg" alt="Fabric 9"></a>
+  <a href="Screenshot_20261204_142236_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142236_Gallery.jpg" alt="Fabric 10"></a>
+  <a href="Screenshot_20261205_150317_Gallery.jpg" target="_blank"><img src="Screenshot_20261205_150317_Gallery.jpg" alt="Fabric 11"></a>
+  <a href="guru-fabric-12.png" target="_blank"><img src="guru-fabric-12.png" alt="Fabric 12"></a>
+
+  <a href="guru-fabric-13.png" target="_blank" hidden><img src="guru-fabric-13.png" alt="Fabric 13"></a>
+  <a href="guru-fabric-14.png" target="_blank" hidden><img src="guru-fabric-14.png" alt="Fabric 14"></a>
+  <a href="guru-fabric-15.jpg" target="_blank" hidden><img src="guru-fabric-15.jpg" alt="Fabric 15"></a>
+  <a href="guru-fabric-16.jpg" target="_blank" hidden><img src="guru-fabric-16.jpg" alt="Fabric 16"></a>
+
+</div>
+
+<button type="button" class="fabric-more-btn" id="fabricMoreBtn">
+  <span class="more-plus">+</span>
+  <span class="more-title">SHOW MORE FABRICS</span>
+  <span class="more-arrow">↓</span>
+</button>
 
         <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20am%20interested%20in%20shirt%20fabric%20and%20stitching.">Enquire on WhatsApp →</a>
       </div>
@@ -527,6 +576,38 @@ button {
 button:hover {
   transform: translateY(-2px);
 }
-</style>
+</style>  
+<script>
+const fabrics = document.querySelectorAll(
+  "#fabricGallery a"
+);
+
+const moreBtn = document.getElementById(
+  "fabricMoreBtn"
+);
+
+let shown = 4;
+
+// Initially show only 4 fabrics
+fabrics.forEach((fabric, index) => {
+  if (index >= 4) {
+    fabric.hidden = true;
+  }
+});
+
+moreBtn.addEventListener("click", function () {
+  const next = Math.min(shown + 4, fabrics.length);
+
+  for (let i = shown; i < next; i++) {
+    fabrics[i].hidden = false;
+  }
+
+  shown = next;
+
+  if (shown >= fabrics.length) {
+    moreBtn.remove();
+  }
+});
+</script>
 </body>
 </html>
