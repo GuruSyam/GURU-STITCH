@@ -266,42 +266,102 @@ textarea{min-height:90px;resize:vertical}
         </div>
 
         
-<div class="fabric-gallery" id="fabricGallery">
 
-  <a href="Screenshot_20261204_142200_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142200_Gallery.jpg" alt="Fabric 1"></a>
-  <a href="Screenshot_20261204_142204_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142204_Gallery.jpg" alt="Fabric 2"></a>
-  <a href="Screenshot_20261204_142207_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142207_Gallery.jpg" alt="Fabric 3"></a>
-  <a href="Screenshot_20261204_142210_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142210_Gallery.jpg" alt="Fabric 4"></a>
+<div class="fabric-rows" id="fabricGallery">
 
-  <a href="Screenshot_20261204_142217_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142217_Gallery.jpg" alt="Fabric 5"></a>
-  <a href="Screenshot_20261204_142221_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142221_Gallery.jpg" alt="Fabric 6"></a>
-  <a href="Screenshot_20261204_142226_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142226_Gallery.jpg" alt="Fabric 7"></a>
-<!-- FABRIC 12 -->
-<a href="file_00000000d9e08211848804d778813f71.png" target="_blank">
-  <img src="file_00000000d9e08211848804d778813f71.png" alt="Fabric 12">
-</a>
-  <a href="Screenshot_20261204_142232_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142232_Gallery.jpg" alt="Fabric 9"></a>
-  <a href="Screenshot_20261204_142236_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142236_Gallery.jpg" alt="Fabric 10"></a>
-  <a href="Screenshot_20261205_150317_Gallery.jpg" target="_blank"><img src="Screenshot_20261205_150317_Gallery.jpg" alt="Fabric 11"></a>
-  
-  <a href="guru-fabric-13.png" target="_blank" hidden><img src="guru-fabric-13.png" alt="Fabric 13"></a>
+  <!-- ROW 1: FABRICS 1, 2, 3 + 13 -->
+  <div class="fabric-row">
 
-<!-- FABRIC 14 -->
-<a href="file_00000000409c8210ba05c594f3ccde8f.png" target="_blank">
-  <img src="file_00000000409c8210ba05c594f3ccde8f.png" alt="Fabric 14">
-</a>
+    <a href="Screenshot_20261204_142200_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142200_Gallery.jpg" alt="Fabric 1"></a>
+    <a href="Screenshot_20261204_142204_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142204_Gallery.jpg" alt="Fabric 2"></a>
+    <a href="Screenshot_20261204_142207_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142207_Gallery.jpg" alt="Fabric 3"></a>
 
-  
-<!-- FABRIC 10 -->
-<a href="Screenshot_20261204_142230_Gallery.jpg" target="_blank">
-  <img src="Screenshot_20261204_142230_Gallery.jpg" alt="Fabric 10">
-</a>
+    <div class="reveal-slot">
+      <button class="see-more-card" type="button" onclick="showExtraFabric(1)">
+        <span class="plus">+</span>
+        <span class="see-text">See More</span>
+        <span class="arrows">»</span>
+      </button>
+      <div class="extra-fabric" id="extraFabric1" hidden>
+        <img src="guru-fabric-13.png" alt="Fabric 13">
+        <button class="back-fabric" type="button" onclick="hideExtraFabric(1)">← Back to Fabrics</button>
+      </div>
+    </div>
+
+  </div>
+  <p class="fabric-caption">Tap See More to explore more fabrics</p>
 
 
-  <a href="guru-fabric-15.jpg" target="_blank" hidden><img src="guru-fabric-15.jpg" alt="Fabric 15"></a>
-  <a href="guru-fabric-16.jpg" target="_blank" hidden><img src="guru-fabric-16.jpg" alt="Fabric 16"></a>
+  <!-- ROW 2: FABRICS 4, 5, 6 + 14 -->
+  <div class="fabric-row">
+
+    <a href="Screenshot_20261204_142210_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142210_Gallery.jpg" alt="Fabric 4"></a>
+    <a href="Screenshot_20261204_142217_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142217_Gallery.jpg" alt="Fabric 5"></a>
+    <a href="Screenshot_20261204_142221_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142221_Gallery.jpg" alt="Fabric 6"></a>
+
+    <div class="reveal-slot">
+      <button class="see-more-card" type="button" onclick="showExtraFabric(2)">
+        <span class="plus">+</span>
+        <span class="see-text">See More</span>
+        <span class="arrows">»</span>
+      </button>
+      <div class="extra-fabric" id="extraFabric2" hidden>
+        <img src="file_00000000409c8210ba05c594f3ccde8f.png" alt="Fabric 14">
+        <button class="back-fabric" type="button" onclick="hideExtraFabric(2)">← Back to Fabrics</button>
+      </div>
+    </div>
+
+  </div>
+  <p class="fabric-caption">Tap See More to explore more fabrics</p>
+
+
+  <!-- ROW 3: FABRICS 7, 8, 9 + 15 -->
+  <div class="fabric-row">
+
+    <a href="Screenshot_20261204_142226_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142226_Gallery.jpg" alt="Fabric 7"></a>
+    <a href="Screenshot_20261204_142230_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142230_Gallery.jpg" alt="Fabric 8"></a>
+    <a href="Screenshot_20261204_142232_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142232_Gallery.jpg" alt="Fabric 9"></a>
+
+    <div class="reveal-slot">
+      <button class="see-more-card" type="button" onclick="showExtraFabric(3)">
+        <span class="plus">+</span>
+        <span class="see-text">See More</span>
+        <span class="arrows">»</span>
+      </button>
+      <div class="extra-fabric" id="extraFabric3" hidden>
+        <img src="guru-fabric-15.jpg" alt="Fabric 15">
+        <button class="back-fabric" type="button" onclick="hideExtraFabric(3)">← Back to Fabrics</button>
+      </div>
+    </div>
+
+  </div>
+  <p class="fabric-caption">Tap See More to explore more fabrics</p>
+
+
+  <!-- ROW 4: FABRICS 10, 11, 12 + 16 -->
+  <div class="fabric-row">
+
+    <a href="Screenshot_20261204_142236_Gallery.jpg" target="_blank"><img src="Screenshot_20261204_142236_Gallery.jpg" alt="Fabric 10"></a>
+    <a href="Screenshot_20261205_150317_Gallery.jpg" target="_blank"><img src="Screenshot_20261205_150317_Gallery.jpg" alt="Fabric 11"></a>
+    <a href="file_00000000d9e08211848804d778813f71.png" target="_blank"><img src="file_00000000d9e08211848804d778813f71.png" alt="Fabric 12"></a>
+
+    <div class="reveal-slot">
+      <button class="see-more-card" type="button" onclick="showExtraFabric(4)">
+        <span class="plus">+</span>
+        <span class="see-text">See More</span>
+        <span class="arrows">»</span>
+      </button>
+      <div class="extra-fabric" id="extraFabric4" hidden>
+        <img src="guru-fabric-16.jpg" alt="Fabric 16">
+        <button class="back-fabric" type="button" onclick="hideExtraFabric(4)">← Back to Fabrics</button>
+      </div>
+    </div>
+
+  </div>
+  <p class="fabric-caption">Tap See More to explore more fabrics</p>
 
 </div>
+
 
         <a class="service-btn" href="https://wa.me/918356990929?text=Hello%20GURU%20STITCH%2C%20I%20am%20interested%20in%20shirt%20fabric%20and%20stitching.">Enquire on WhatsApp →</a>
       </div>
@@ -570,51 +630,158 @@ document.getElementById('copyUpi').addEventListener('click', async function() {
   setTimeout(() => { this.textContent = 'Copy UPI ID'; }, 1800);
 });
 </script>
-  <style>
-body {
-  background-color: #101010;
-  color: #f5f5f5;
+  <style>  /* GURU STITCH FABRIC GALLERY */
+.fabric-rows {
+width: 100%;
+margin-top: 15px;
 }
-button {
-  border-radius: 30px;
-  font-weight: 700;
-  transition: 0.3s ease;
+
+.fabric-row {
+display: grid;
+grid-template-columns: repeat(4, minmax(0, 1fr));
+gap: 8px;
+width: 100%;
+align-items: stretch;
 }
-button:hover {
-  transform: translateY(-2px);
+
+.fabric-row > a {
+display: block;
+min-width: 0;
+aspect-ratio: 0.82;
+overflow: hidden;
+border-radius: 10px;
+border: 1px solid #756039;
 }
-</style>  
+
+.fabric-row > a img {
+display: block;
+width: 100%;
+height: 100%;
+object-fit: cover;
+}
+
+/* SEE MORE CARD */
+
+.reveal-slot {
+min-width: 0;
+aspect-ratio: 0.82;
+position: relative;
+overflow: hidden;
+border-radius: 10px;
+}
+
+.see-more-card {
+width: 100%;
+height: 100%;
+padding: 3px;
+background: radial-gradient(circle at top right, #44351b, #101010 70%);
+border: 1px solid #d6b36a;
+border-radius: 10px;
+box-shadow: inset 0 0 12px #d6b36a22;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+gap: 5px;
+color: #e4c17c;
+cursor: pointer;
+}
+
+.see-more-card .plus {
+font-size: 30px;
+line-height: 1;
+border: 2px solid #d6b36a;
+border-radius: 50%;
+width: 38px;
+height: 38px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.see-more-card .see-text {
+font-family: Georgia, serif;
+font-size: clamp(10px, 2.5vw, 16px);
+font-style: italic;
+font-weight: bold;
+}
+
+.see-more-card .arrows {
+font-size: 25px;
+line-height: 1;
+}
+
+/* EXTRA FABRIC AFTER TAPPING */
+
+.extra-fabric {
+width: 100%;
+height: 100%;
+position: relative;
+}
+
+.extra-fabric[hidden] {
+display: none !important;
+}
+
+.extra-fabric img {
+display: block;
+width: 100%;
+height: 100%;
+object-fit: cover;
+border: 1px solid #d6b36a;
+border-radius: 10px;
+}
+
+.back-fabric {
+position: absolute;
+bottom: 5px;
+left: 3px;
+right: 3px;
+width: calc(100% - 6px);
+padding: 5px 2px;
+background: #101010eF;
+color: #e4c17c;
+border: 1px solid #d6b36a;
+border-radius: 6px;
+font-size: 9px;
+cursor: pointer;
+}
+
+/* GOLD DIVIDER TEXT */
+
+.fabric-caption {
+text-align: center;
+color: #d6b36a;
+font-family: Georgia, serif;
+font-size: 11px;
+margin: 9px 0 17px;
+}
+
+.fabric-caption::before,
+.fabric-caption::after {
+content: "━━━━";
+color: #806b43;
+margin: 0 5px;
+font-size: 9px;
+}
+
+</style>
 <script>
-const fabrics = document.querySelectorAll(
-  "#fabricGallery a"
-);
+function showExtraFabric(number) {
+  const row = document.getElementById("extraFabric" + number);
+  const button = row.previousElementSibling;
 
-const moreBtn = document.getElementById(
-  "fabricMoreBtn"
-);
+  row.hidden = false;
+  button.style.display = "none";
+}
 
-let shown = 4;
+function hideExtraFabric(number) {
+  const row = document.getElementById("extraFabric" + number);
+  const button = row.previousElementSibling;
 
-// Initially show only 4 fabrics
-fabrics.forEach((fabric, index) => {
-  if (index >= 4) {
-    fabric.hidden = true;
-  }
-});
-
-moreBtn.addEventListener("click", function () {
-  const next = Math.min(shown + 4, fabrics.length);
-
-  for (let i = shown; i < next; i++) {
-    fabrics[i].hidden = false;
-  }
-
-  shown = next;
-
-  if (shown >= fabrics.length) {
-    moreBtn.remove();
-  }
-});
+  row.hidden = true;
+  button.style.display = "flex";
+}
 </script>
 </body>
 </html>
