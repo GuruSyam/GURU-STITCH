@@ -934,6 +934,29 @@ font-size: 9px;
 
 </style>
 <script>
+  
+function showExtraFabric(number) {
+  const section = document.getElementById("extraFabric" + number);
+
+  if (!section) return;
+
+  const button = section.previousElementSibling;
+
+  section.hidden = false;
+  button.style.display = "none";
+}
+
+function hideExtraFabric(number) {
+  const section = document.getElementById("extraFabric" + number);
+
+  if (!section) return;
+
+  const button = section.previousElementSibling;
+
+  section.hidden = true;
+  button.style.display = "";
+</script>
+  
 function showExtraFabric(number) {
   const row = document.getElementById("extraFabric" + number);
   const button = row.previousElementSibling;
