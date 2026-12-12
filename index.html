@@ -992,37 +992,5 @@ function hideExtraFabric(number) {
   section.hidden = true;
   button.style.display = "";
 </script>
-  
-function showExtraFabric(number) {
-  const row = document.getElementById("extraFabric" + number);
-  const button = row.previousElementSibling;
-
-  row.hidden = false;
-  button.style.display = "none";
-}
-
-function hideExtraFabric(number) {
-  const row = document.getElementById("extraFabric" + number);
-  const button = row.previousElementSibling;
-
-  row.hidden = true;
-  button.style.display = "flex";
-function hideExtraFabric(number) {
-  // Your existing code
-}
-
-// PASTE NEW PANT FABRIC CODE HERE
-
-function showPantExtraFabric(number) {
-  const section = document.getElementById("pantExtraFabric" + number);
-  section.hidden = false;
-  section.previousElementSibling.style.display = "none";
-}
-
-function hidePantExtraFabric(number) {
-  const section = document.getElementById("pantExtraFabric" + number);
-  section.hidden = true;
-  section.previousElementSibling.style.display = "";
-</script>
 </body>
 </html>
