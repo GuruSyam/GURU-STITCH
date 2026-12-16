@@ -818,68 +818,69 @@ document.getElementById('copyUpi').addEventListener('click', async function() {
 });
 </script>
   
+/* GURU STITCH - COMPACT 3 COLUMN DESIGN GALLERY */
 
-/* GURU STITCH - MOBILE WIDTH FIX */
-
-html, body {
+.shirt-design-section {
   width: 100%;
   max-width: 100%;
-  margin: 0;
-  overflow-x: hidden;
-  box-sizing: border-box;
-}
-
-*, *::before, *::after {
-  box-sizing: border-box;
-}
-
-#shirt-designs,
-.shirt-design-section {
-  width: 100% !important;
-  max-width: 100% !important;
+  padding: 18px 5px;
+  background: #101010;
 }
 
 .shirt-design-wrap {
-  width: 100% !important;
-  max-width: 100% !important;
-  padding: 0 8px;
-  margin: 0 auto;
+  width: 100%;
+  max-width: 100%;
+  margin: auto;
+  padding: 0 5px;
 }
 
 .shirt-design-gallery {
-  width: 100% !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  width: 100%;
 }
 
 .shirt-design-card {
-  width: 100%;
   min-width: 0;
+  width: 100%;
+  padding: 3px;
+  background: #191919;
+  border: 1px solid #756039;
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
 }
 
 .shirt-design-card img {
+  display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 0.75;
   object-fit: contain;
+  background: #101010;
+  border-radius: 5px;
 }
 
+.shirt-design-card h3 {
+  color: #e4c17c;
+  font-family: Georgia, serif;
+  font-size: 9px;
+  margin: 7px 0;
 }
 
 .shirt-enquire {
   display: block;
+  width: 100%;
+  padding: 7px 2px;
+  font-size: 8px;
   background: linear-gradient(135deg, #d6b36a, #f0dfb4);
   color: #17130c;
-  text-decoration: none;
-  font-size: 9px;
-  font-weight: bold;
-  padding: 9px 2px;
   border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
 }
 
-@media(max-width:350px) {
-  .shirt-design-gallery { gap: 6px; }
-  .shirt-design-card { padding: 3px; }
-}
 </style>
 </script>
  
