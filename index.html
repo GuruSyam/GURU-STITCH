@@ -817,166 +817,98 @@ document.getElementById('copyUpi').addEventListener('click', async function() {
   setTimeout(() => { this.textContent = 'Copy UPI ID'; }, 1800);
 });
 </script>
-  <style>  /* GURU STITCH FABRIC GALLERY */
-.fabric-rows {
-width: 100%;
-margin-top: 15px;
-}
-
-.fabric-row {
-display: grid;
-grid-template-columns: repeat(4, minmax(0, 1fr));
-gap: 8px;
-width: 100%;
-align-items: stretch;
-}
-
-.fabric-row > a {
-display: block;
-min-width: 0;
-aspect-ratio: 0.82;
-overflow: hidden;
-border-radius: 10px;
-border: 1px solid #756039;
-}
-
-.fabric-row > a img {
-display: block;
-width: 100%;
-height: 100%;
-object-fit: cover;
-}
-
-/* SEE MORE CARD */
-
-.reveal-slot {
-min-width: 0;
-aspect-ratio: 0.82;
-position: relative;
-overflow: hidden;
-border-radius: 10px;
-}
-
-.see-more-card {
-width: 100%;
-height: 100%;
-padding: 3px;
-background: radial-gradient(circle at top right, #44351b, #101010 70%);
-border: 1px solid #d6b36a;
-border-radius: 10px;
-box-shadow: inset 0 0 12px #d6b36a22;
-display: flex;
-flex-direction: column;
-justify-content: center;
-align-items: center;
-gap: 5px;
-color: #e4c17c;
-cursor: pointer;
-}
-
-.see-more-card .plus {
-font-size: 30px;
-line-height: 1;
-border: 2px solid #d6b36a;
-border-radius: 50%;
-width: 38px;
-height: 38px;
-display: flex;
-justify-content: center;
-align-items: center;
-}
-
-.see-more-card .see-text {
-font-family: Georgia, serif;
-font-size: clamp(10px, 2.5vw, 16px);
-font-style: italic;
-font-weight: bold;
-}
-
-.see-more-card .arrows {
-font-size: 25px;
-line-height: 1;
-}
-
-/* EXTRA FABRIC AFTER TAPPING */
-
-.extra-fabric {
-width: 100%;
-height: 100%;
-position: relative;
-}
-
-.extra-fabric[hidden] {
-display: none !important;
-}
-
-.extra-fabric img {
-display: block;
-width: 100%;
-height: 100%;
-object-fit: cover;
-border: 1px solid #d6b36a;
-border-radius: 10px;
-}
-
-.back-fabric {
-position: absolute;
-bottom: 5px;
-left: 3px;
-right: 3px;
-width: calc(100% - 6px);
-padding: 5px 2px;
-background: #101010eF;
-color: #e4c17c;
-border: 1px solid #d6b36a;
-border-radius: 6px;
-font-size: 9px;
-cursor: pointer;
-}
-
-/* GOLD DIVIDER TEXT */
-
-.fabric-caption {
-text-align: center;
-color: #d6b36a;
-font-family: Georgia, serif;
-font-size: 11px;
-margin: 9px 0 17px;
-}
-
-.fabric-caption::before,
-.fabric-caption::after {
-content: "━━━━";
-color: #806b43;
-margin: 0 5px;
-font-size: 9px;
-}
-
-</style>
-<script>
   
+/* GURU STITCH - EXCLUSIVE SHIRT COLLECTION */
 
-function showExtraFabric(number) {
-  const section = document.getElementById("extraFabric" + number);
-
-  if (!section) return;
-
-  const button = section.previousElementSibling;
-
-  section.hidden = false;
-  button.style.display = "none";
+.shirt-design-section {
+  background: #101010;
+  padding: 30px 10px;
 }
 
-function hideExtraFabric(number) {
-  const section = document.getElementById("extraFabric" + number);
+.shirt-design-wrap {
+  max-width: 1100px;
+  margin: auto;
+}
 
-  if (!section) return;
+.shirt-design-section h2 {
+  color: #d6b36a;
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 25px;
+}
 
-  const button = section.previousElementSibling;
+.shirt-design-subtitle {
+  color: #e8dcc2;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 2px;
+  margin-bottom: 22px;
+}
 
-  section.hidden = true;
-  button.style.display = "";
+.shirt-design-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
 
+.shirt-design-card {
+  min-width: 0;
+  background: #191919;
+  border: 1px solid #8f713d;
+  border-radius: 9px;
+  overflow: hidden;
+  padding: 5px;
+  text-align: center;
+}
+
+.shirt-design-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  background: #101010;
+  border-radius: 5px;
+}
+
+.shirt-design-card h3 {
+  color: #e4c17c;
+  font-family: Georgia, serif;
+  font-size: 10px;
+  margin: 9px 0;
+}
+
+.shirt-enquire {
+  display: block;
+  background: linear-gradient(135deg, #d6b36a, #f0dfb4);
+  color: #17130c;
+  text-decoration: none;
+  font-size: 9px;
+  font-weight: bold;
+  padding: 9px 2px;
+  border-radius: 5px;
+}
+
+@media(max-width:350px) {
+  .shirt-design-gallery { gap: 6px; }
+  .shirt-design-card { padding: 3px; }
+}
+</style>
 </script>
+ 
+document.querySelectorAll(".shirt-enquire").forEach(button => {
+  const number = button.dataset.design;
+
+  const message = `Hello GURU STITCH,
+
+I am interested in Shirt Design No. ${number}.
+
+Please share the price and details.`;
+
+  button.href = "https://wa.me/918356990929?text=" +
+    encodeURIComponent(message);
+
+  button.target = "_blank";
+});
+ 
 </body>
 </html>
