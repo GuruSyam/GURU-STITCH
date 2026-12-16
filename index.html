@@ -818,68 +818,44 @@ document.getElementById('copyUpi').addEventListener('click', async function() {
 });
 </script>
   
-/* GURU STITCH - COMPACT 3 COLUMN DESIGN GALLERY */
 
-.shirt-design-section {
-  width: 100%;
-  max-width: 100%;
-  padding: 18px 5px;
-  background: #101010;
+/* FINAL SHIRT GALLERY SIZE FIX */
+
+#shirt-designs .shirt-design-gallery {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 8px !important;
+  width: 100% !important;
 }
 
-.shirt-design-wrap {
-  width: 100%;
-  max-width: 100%;
-  margin: auto;
-  padding: 0 5px;
+#shirt-designs .shirt-design-card {
+  width: 100% !important;
+  min-width: 0 !important;
+  padding: 3px !important;
+  margin: 0 !important;
+  border: 1px solid #d6b36a !important;
+  border-radius: 8px !important;
+  overflow: hidden !important;
 }
 
-.shirt-design-gallery {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 8px;
-  width: 100%;
+#shirt-designs .shirt-design-card img {
+  width: 100% !important;
+  height: auto !important;
+  aspect-ratio: 3 / 4 !important;
+  object-fit: contain !important;
+  display: block !important;
 }
 
-.shirt-design-card {
-  min-width: 0;
-  width: 100%;
-  padding: 3px;
-  background: #191919;
-  border: 1px solid #756039;
-  border-radius: 8px;
-  overflow: hidden;
-  text-align: center;
+#shirt-designs .shirt-design-card h3 {
+  font-size: 9px !important;
+  margin: 6px 0 !important;
 }
 
-.shirt-design-card img {
-  display: block;
-  width: 100%;
-  height: auto;
-  aspect-ratio: 0.75;
-  object-fit: contain;
-  background: #101010;
-  border-radius: 5px;
+#shirt-designs .shirt-enquire {
+  font-size: 8px !important;
+  padding: 7px 2px !important;
 }
 
-.shirt-design-card h3 {
-  color: #e4c17c;
-  font-family: Georgia, serif;
-  font-size: 9px;
-  margin: 7px 0;
-}
-
-.shirt-enquire {
-  display: block;
-  width: 100%;
-  padding: 7px 2px;
-  font-size: 8px;
-  background: linear-gradient(135deg, #d6b36a, #f0dfb4);
-  color: #17130c;
-  border-radius: 5px;
-  text-decoration: none;
-  font-weight: bold;
-}
 
 </style>
 </script>
