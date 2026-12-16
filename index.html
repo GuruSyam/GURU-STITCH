@@ -856,34 +856,36 @@ document.getElementById('copyUpi').addEventListener('click', async function() {
   padding: 7px 2px !important;
 }
 
-/* GURU STITCH - PANT FABRIC 3 COLUMN LAYOUT */
 
-.fabric-rows {
+/* PANT FABRIC COLLECTION - 3 IMAGES PER ROW */
+
+.pant-fabric-collection {
   width: 100% !important;
+  max-width: 100% !important;
+  overflow: hidden;
 }
 
-.fabric-row {
+.pant-fabric-collection .fabric-row {
   display: grid !important;
   grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   gap: 8px !important;
   width: 100% !important;
-  align-items: stretch !important;
+  align-items: stretch;
 }
 
-.fabric-row > a,
-.fabric-row > .reveal-slot {
+.pant-fabric-collection .fabric-row > a,
+.pant-fabric-collection .reveal-slot {
   width: 100% !important;
   min-width: 0 !important;
   aspect-ratio: 0.82 !important;
-  overflow: hidden !important;
+  overflow: hidden;
 }
 
-.fabric-row > a img,
-.fabric-row .extra-fabric img {
+.pant-fabric-collection .fabric-row > a img {
   width: 100% !important;
   height: 100% !important;
   object-fit: cover !important;
-  display: block !important;
+  display: block;
 }
 
 
