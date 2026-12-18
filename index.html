@@ -975,7 +975,8 @@ textarea{min-height:90px;resize:vertical}
 <footer class="footer"><div class="wrap">© GURU STITCH. Tailoring enquiries and orders are confirmed directly by the shop.</div></footer>
 
 <script>
-document.getElementById('orderForm').addEventListener('submit', function(e) {
+
+document.getElementById('orderForm').addEventListener('submit', async function(e) {
   e.preventDefault();
 
   const v = id => document.getElementById(id).value.trim();
@@ -1001,21 +1002,43 @@ document.getElementById('orderForm').addEventListener('submit', function(e) {
     ? 'Customer requests advance waiver - OWNER APPROVAL REQUIRED. Normal advance: ' + advance
     : 'Advance required: ' + advance;
 
-  const msg = [
-    'GURU STITCH - New Customer Enquiry',
-    'Name: ' + v('name'),
-    'Mobile: ' + v('phone'),
-    'Area: ' + (v('area') || 'Not provided'),
-    'Service: ' + service,
-    'Size: ' + (v('size') || 'Not selected'),
-    'Quantity: ' + (v('qty') || '1'),
-    'Measurements / details: ' + (v('measure') || 'None'),
-    'Enquiry type: ' + v('purpose'),
-    'Advance: ' + advanceMessage
-  ].join('\n');
+  const payload = {
+    customerName: v('name'),
+    whatsapp: v('phone'),
+    service: service,
+    fabric: v('measure') || 'Not specified',
+    quantity: v('qty') || '1',
+    totalAmount: '',
+    advancePaid: '',
+    balance: '',
+    paymentStatus: 'Not paid / To be confirmed',
+    status: 'New',
+    designNumber: '',
+    notes: [
+      'Area: ' + (v('area') || 'Not provided'),
+      'Size: ' + (v('size') || 'Not selected'),
+      'Measurements/details: ' + (v('measure') || 'None'),
+      'Enquiry type: ' + v('purpose'),
+      'Advance: ' + advanceMessage
+    ].join('\n')
+  };
 
-  window.open('https://wa.me/918356990929?text=' + encodeURIComponent(msg), '_blank');
+  try {
+    await fetch('https://script.google.com/macros/s/AKfycbyNkjhnqi-1uvX2TESfwtbDwBYqaPy5KcHXUv2lr5bT5lYOVeGF8qAy7x_zmejyeFXW3A/exec', {
+      method: 'POST',
+      mode: 'no-cors',
+      headers: {
+        'Content-Type': 'text/plain;charset=utf-8'
+      },
+      body: JSON.stringify(payload)
+    });
+
+    alert('Your enquiry request was sent! GURU STITCH will contact you soon.');
+  } catch (error) {
+    alert('Unable to send enquiry. Please try again.');
+  }
 });
+
 
 document.getElementById('reviewForm').addEventListener('submit', function(e) {
   e.preventDefault();
