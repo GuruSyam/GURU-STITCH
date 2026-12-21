@@ -1098,13 +1098,31 @@ document.getElementById('copyUpi').addEventListener('click', async function() {
   setTimeout(() => { this.textContent = 'Copy UPI ID'; }, 1800);
 });
 
+
 document.querySelectorAll(".shirt-enquire").forEach(link => {
-  const number = link.dataset.design;
-  const message = `Hello GURU STITCH,\n\nI am interested in Shirt Design No. ${number}.\n\nPlease share the price and details.`;
-  link.href = "https://wa.me/918356990929?text=" + encodeURIComponent(message);
-  link.target = "_blank";
-  link.rel = "noopener";
+  link.textContent = "Select Design";
+
+  link.addEventListener("click", function(e) {
+    e.preventDefault();
+
+    const number = this.dataset.design;
+    const service = document.getElementById("service");
+    const details = document.getElementById("measure");
+
+    service.value = "Shirt fabric + stitching";
+
+    const selected = "Selected Shirt Design No. " + number;
+
+    details.value = details.value
+      ? details.value + "\n" + selected
+      : selected;
+
+    document.getElementById("order").scrollIntoView({
+      behavior: "smooth"
+    });
+  });
 });
+
 </script>
 
 </body>
